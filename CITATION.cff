@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: wasm_evasion
+repository-code: https://github.com/ASSERT-KTH/wasm_evasion
+authors:
+- family-names: Cabrera Arteaga
+  given-names: Javier
+- family-names: Monperrus
+  given-names: Martin
+- family-names: Toady
+  given-names: Tim
+- family-names: Baudry
+  given-names: Benoit
+preferred-citation:
+  type: article
+  title: WebAssembly diversification for malware evasion
+  authors:
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Monperrus
+    given-names: Martin
+  - family-names: Toady
+    given-names: Tim
+  - family-names: Baudry
+    given-names: Benoit
+  year: 2023
+  journal: Computers & Security
+  doi: 10.1016/j.cose.2023.103296
+  url: https://arxiv.org/abs/2212.08427
+  identifiers:
+  - type: other
+    value: arXiv:2212.08427
